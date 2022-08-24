@@ -1,0 +1,4 @@
+Welcome to the bitacoras-2022 wiki!
+
+#+Bitácoras
+Bitácora 1 (16/08/2022): [aquí](https://github.com/diegovergaravidal/bitacoras-2022/wiki/Bit%C3%A1cora-1---Diego-Vergara-V.)
