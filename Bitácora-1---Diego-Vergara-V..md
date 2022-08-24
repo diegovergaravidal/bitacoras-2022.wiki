@@ -3,5 +3,6 @@ La primera capacitación consistió en una presentación sobre los elementos de 
 
 El equipo de trabajo enfrentó el desafío satisfactoriamente, pudiendo seguir las instrucciones correctamente, sin dificultades que no pudieron ser resueltas con la ayuda del equipo docente. Las partes del Duckiebot fueron reconocidas y relacionadas con las piezas de un robot, logrando adquirir una imagen general de la estructura y funcionamiento mecánico del Duckiebot (y de los robots en general), entablando una estrecha relación emocional con este.
 
+🦆
 
 
