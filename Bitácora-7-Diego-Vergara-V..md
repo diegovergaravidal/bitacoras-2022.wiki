@@ -1,0 +1,7 @@
+La clase realizada el martes 4 de octubre se trató sobre Machine Learning. En la clase teórica, se introdujo este concepto, repasando sus fundamentos, métodos y relevancia en la industria actual. Respecto al desafío, este consistió en implementar un detector de patos basado en Machine Learning.
+
+Para ello, se creó un nodo de ROS inspirado en el nodo creado para la detección de patos por colores. Opuesto a este método, primero, se pasó la imagen de color a blanco y negro (Mono), la cual serviría como input para el detector de Machine Learning ya entrenado "cascade3_LBP_.xml" entregado por el cuerpo docente. Este proceso, en teoría, entregaría como output la posición de los patos detectado, sobre las cuales se dibujaría rectángulos (al igual que en el detector anterior) [ml.py](https://github.com/anquilosaurus08/bitacoras-2022-Vicente-Nunez/blob/main/Capacitacion%207.py) (líneas 29 a 36). Sin embargo, el script resultó no funcionar. Luego de intervención del equipo docente, este concluyó que el error estaba en el archivo "cascade3_LBP_.xml". Se entregó un nuevo archivo para sustituir a este, el cual será probado en la siguiente capacitación.
+
+Dado que el área de Machine Learning es muy complejA y aún en constante desarrollo, esta clase sirvió más como una introducción inicial al tema que una profundización técnica del tema, con la cual implementar inmediatamente desde 0 un método de esta área. De todas maneras, se espera experimentar la efectividad de este método en nuestros Duckiebots.
+
+🦆🦆🦆🦆🦆🦆🦆
