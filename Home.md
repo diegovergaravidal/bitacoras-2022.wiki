@@ -6,6 +6,9 @@
  + Bitácora 5 (20/09/2022): [aquí](https://github.com/diegovergaravidal/bitacoras-2022/wiki/Bit%C3%A1cora-5-Diego-Vergara-V.)
  + Bitácora 6 (27/09/2022): [aquí](https://github.com/diegovergaravidal/bitacoras-2022/wiki/Bit%C3%A1cora-6-Diego-Vergara-V.)
  + Bitácora 7 (04/10/2022): [aquí](https://github.com/diegovergaravidal/bitacoras-2022/wiki/Bit%C3%A1cora-7-Diego-Vergara-V.)
+ + Bitácora 8 (11/10/2022): [aquí](https://github.com/diegovergaravidal/bitacoras-2022/wiki/Bitacora-8-Diego-Vergara-V.)
+
+
 
 
 
